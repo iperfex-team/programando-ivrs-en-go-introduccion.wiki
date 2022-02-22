@@ -172,6 +172,25 @@ make dev
 cd /root/programando-ivrs-en-go-introduccion/docker
 docker-compose up -d
 ```
+## Zoiper client
+
+Vamos a utilizar **Zoiper v5** y configuramos la extension 100 usando protocolo IAX2
+
+Download: **https://www.zoiper.com/en/voip-softphone/download/current**
+
+user: 100
+
+pass: 12345
+
+port: 4569
+
+[![Zoiper01](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper01.png)
+[![Zoiper02](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper02.png)
+[![Zoiper03](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper03.png)
+[![Zoiper04](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper04.png)
+[![Zoiper05](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper05.png)
+[![Zoiper06](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper06.png)
+[![Zoiper07](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper07.png)
 
 ## Visual Studio Code 
 
