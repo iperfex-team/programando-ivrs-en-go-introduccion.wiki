@@ -67,6 +67,8 @@ func handler(a *agi.AGI) {
 }
 ```
 
+### Attach Shell (fastagi-dev)
+
 Vamos a ejecutar el código fuente desde El contenedor de **Docker fastagi-dev** para ello, desde el menu izquierda hacemos click en el icono de Docker
 
 Luego desde el listado de Contenedores en ejecución, hacemos click y seleccionamos **Attach Shell** como en la siguiente imagen.
@@ -140,6 +142,8 @@ drwxr-xr-x    3 root     root          4096 Feb 21 12:52 ..
 Ahora vamos a ejecutar por primera vez nuestro servicio. En este caso vamos a ejecutarlo sin compilar para hacer pruebas y al finalizar los ejemplos vamos a crear nuestro binario.
 
 ![go run ejemplo0](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-ejemplo0.png)
+
+### Attach Shell (asterisk-iax2)
 
 Por último vamos a ejecutar nuestro contenedor de **voip** como hicimos con el contenedor de **fastagi** de la misma forma.
 
