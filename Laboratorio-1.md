@@ -177,11 +177,15 @@ Y cada comando nos devuelve un TX 200
 
 ### Ejemplo1
 
-* [VERBOSE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_answer)
-* [ANSWER]
-* [SET VARIABLE]
+### AGI Commands
+
+https://wiki.asterisk.org/wiki/display/AST/AGI+Commands
+
+* [VERBOSE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_verbose)
+* [ANSWER](https://wiki.asterisk.org/wiki/display/AST/AGICommand_answer)
+* [SET VARIABLE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_set+variable)
 * [STREAM FILE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_stream+file)
-* [HANGUP]
+* [HANGUP](https://wiki.asterisk.org/wiki/display/AST/AGICommand_hangup)
 
 
 ```bash
