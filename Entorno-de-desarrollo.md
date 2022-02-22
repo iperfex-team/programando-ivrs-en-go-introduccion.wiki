@@ -156,13 +156,13 @@ gh repo clone iperfex-team/programando-ivrs-en-go-introduccion
 **Asterisk**
 
 ```bash
-cd /root/programando-ivrs-en-go-introduccion/build/asterisk-iax2
+cd /root/programando-ivrs-en-go-introduccion/docker/build/asterisk-iax2
 make
 ```
 
 **FastAGI**
 ```bash
-cd /root/programando-ivrs-en-go-introduccion/build/fastagi
+cd /root/programando-ivrs-en-go-introduccion/docker/build/fastagi
 make dev
 ```
 
