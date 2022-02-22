@@ -384,3 +384,19 @@ go run ejemplo2
 
 Nos cambiamos de terminal al contenedor **asterisk-iax2** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-asterisk-iax2)
 
+Editamos el contexto para enviar al **FastAGI** distinto argumento, para ello vamos a editar el **extensions.conf** y modificaremos el contexto fastagi
+
+```bash
+vim +48 extensions.conf
+```
+![vim +48 extensions.conf](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-vim-48-extension-conf.png)
+
+La idea es enviar uno por uno **prueba1** al **prueba4**
+
+![Cambiar argumento](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-vim-extension-conf.png)
+
+Dentro de la terminal presionamos la tecla **i** "para estar en modo edición INSERT", nos movemos con el cursor ivrdemo1 "Posición 41"
+
+Hacemos el primer ejemplo que seria prueba1:
+
+![prueba1](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-vim-48-extension-conf-prueba1.png)
