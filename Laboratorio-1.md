@@ -20,7 +20,9 @@ Hagamos nuestro primer código en **Go** y veamos su potencial :) https://go.dev
 
 ## Asterisk AGI library for Go
 
-Vamos a utilizar la librería [Asterisk AGI library for Go](https://github.com/CyCoreSystems/agi)
+Esta es una biblioteca de interfaz Asterisk AGI que se puede usar tanto para AGI clásico, con un ejecutable independiente, o FastAGI, con un servidor TCP.
+
+[GitHub](https://github.com/CyCoreSystems/agi)
 
 Estas son todas las funciones que tiene la librería:
 
