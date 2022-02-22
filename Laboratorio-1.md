@@ -18,7 +18,7 @@ Hagamos nuestro primer código en **Go** y veamos su potencial :) https://go.dev
 ![Go Playground](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/go_playground.png)
 
 
-## Creando nuestro primer Ejemplo: **Hello World**
+## Asterisk AGI library for Go
 
 Vamos a utilizar la librería [Asterisk AGI library for Go](https://github.com/CyCoreSystems/agi)
 
@@ -46,6 +46,8 @@ Estas son todas las funciones que tiene la librería:
 * Verbose
 * Verbosef
 * WaitForDigit
+
+## Creando nuestro primer Ejemplo: **Hello World**
 
 Desde nuestro **Visual Studio Code** nos conectamos a nuestro servidor de desarrollo utilizando la extensión **Remote - SSH**
 
