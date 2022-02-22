@@ -395,8 +395,28 @@ La idea es enviar uno por uno **prueba1** al **prueba4**
 
 ![Cambiar argumento](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-vim-extension-conf.png)
 
-Dentro de la terminal presionamos la tecla **i** "para estar en modo edición INSERT", nos movemos con el cursor ivrdemo1 "Posición 41"
-
-Hacemos el primer ejemplo que seria prueba1:
+Dentro de la terminal presionamos la tecla **i** "para estar en modo edición INSERT", nos movemos con el cursor hasta la palabra ivrdemo1 que esta en Posición 41 y cambiamos por prueba1:
 
 ![prueba1](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-vim-48-extension-conf-prueba1.png)
+
+Para salvar presionamos la tecla **esc** y luego :wq! "dos puntos + w + q + símbolo de exclamación"
+
+Ejecutamos el comando **asterisk -rvvvvvvvvvvv** y recargamos el dialplan
+
+```bash
+asterisk -rvvvvvvvvvvv
+```
+```bash
+voip*CLI> dialplan reload
+```
+
+Y luego **agi set debug on** dentro de la terminal de Asterisk
+
+```bash
+voip*CLI> agi set debug on
+```
+
+![dialplan reload](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-cli-dialplan-reload.png)
+
+
+Realicemos una llamada desde el **Zoiper** a la extensión **12345** y analicemos la salida.
