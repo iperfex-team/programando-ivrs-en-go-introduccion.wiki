@@ -147,9 +147,29 @@ export PATH=$PATH:/usr/local/sbin:/usr/sbin:/sbin
 source /root/.bashrc
 ```
 ### Clone repositorio GitHub
+
 ```bash
 cd /root
-gh repo clone iperfex-team/Programando-IVRs-en-Golang
+gh repo clone iperfex-team/programando-ivrs-en-go-introduccion
+```
+
+**Asterisk**
+
+```bash
+cd /root/programando-ivrs-en-go-introduccion/build/asterisk-iax2
+make
+```
+
+**FastAGI**
+```bash
+cd /root/programando-ivrs-en-go-introduccion/build/fastagi
+make dev
+```
+
+### Preparación de contenedores Docker
+
+```bash
+
 ```
 
 ## Visual Studio Code 
