@@ -162,10 +162,15 @@ cd /root/programando-ivrs-en-go-introduccion/docker/build/asterisk-iax2
 make
 ```
 
-**FastAGI**
+**FastAGI:**
 ```bash
 cd /root/programando-ivrs-en-go-introduccion/docker/build/fastagi
 make dev
+```
+**Docker Run:**
+```bash
+cd /root/programando-ivrs-en-go-introduccion/docker
+docker-compose up -d
 ```
 
 ## Visual Studio Code 
