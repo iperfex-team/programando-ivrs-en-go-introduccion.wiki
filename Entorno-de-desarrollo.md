@@ -153,6 +153,8 @@ cd /root
 gh repo clone iperfex-team/programando-ivrs-en-go-introduccion
 ```
 
+### Preparación de contenedores Docker
+
 **Asterisk**
 
 ```bash
@@ -164,12 +166,6 @@ make
 ```bash
 cd /root/programando-ivrs-en-go-introduccion/docker/build/fastagi
 make dev
-```
-
-### Preparación de contenedores Docker
-
-```bash
-
 ```
 
 ## Visual Studio Code 
