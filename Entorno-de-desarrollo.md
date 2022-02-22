@@ -174,7 +174,7 @@ docker-compose up -d
 ```
 ## Zoiper client
 
-Vamos a utilizar **Zoiper v5** y configuramos la extension 100 usando protocolo IAX2
+Vamos a utilizar **Zoiper v5** y configuramos la extension 100 usando Protocolo IAX2
 
 Download: **https://www.zoiper.com/en/voip-softphone/download/current**
 
@@ -185,11 +185,29 @@ pass: 12345
 port: 4569
 
 [![Zoiper01](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper01.png)
+
+Ingresamos la IP del Asterisk
+
 [![Zoiper02](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper02.png)
+
+Luego click en **Skip**
+
 [![Zoiper03](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper03.png)
+
+Zoiper detecta automáticamente la configuración en este caso IAX UDP y click **Next**
+
 [![Zoiper04](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper04.png)
+
+Nos muestra la cuenta que hemos creado.
+
 [![Zoiper05](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper05.png)
+
+En el input marcamos *43 para realizar la prueba de eco.
+
 [![Zoiper06](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper06.png)
+
+Al realizar la prueba de eco podemos probar como se escucha, si tenemos eco, el audio en ambos sentidos.
+
 [![Zoiper07](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper07.png)
 
 ## Visual Studio Code 
@@ -206,11 +224,11 @@ Verificamos la **interface ens33** con el comando ifconfig. En mi caso es 172.16
 
 ![ifconfig.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/ifconfig.png)
 
-Volvemos al Visual Studio Code, usaremos **_Plugin Remote-SSH_** para conectarnos al entorno de desarrollo y poder hacer nuestro primer deploy. 
+Volvemos al Visual Studio Code, utilizaremos **_Plugin Remote-SSH_** para conectarnos al entorno de desarrollo y poder realizar nuestro primer deploy. 
 
 Hacemos click en la parte inferior izquierda como se muestra en la imagen y luego se nos abrirá otro menu. 
 
-Hacemos click en **_Remote-SSH: Connect to Host..._**
+Luego click en **_Remote-SSH: Connect to Host..._**
 
 ![vsc-remote-ssh.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh.png)
 
