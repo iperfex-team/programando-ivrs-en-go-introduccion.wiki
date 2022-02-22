@@ -258,7 +258,7 @@ func handler(a *agi.AGI) {
 
 Funciones que vamos a utilizar.
 
-* switch
+* [switch](https://gobyexample.com/switch)
 * a.Answer
 * a.Verbose
 * a.Set
