@@ -164,7 +164,7 @@ Vamos a necesitar tres extensiones:
 
 Verificamos la **interface ens33** con el comando ifconfig. En mi caso es 172.16.0.70
 
-![ifconfig.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/ifconfig.png)
+![ifconfig.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/ifconfig.png)
 
 Volvemos al Visual Studio Code, usaremos **_Plugin Remote-SSH_** para conectarnos al entorno de desarrollo y poder hacer nuestro primer deploy. 
 
@@ -172,23 +172,23 @@ Hacemos click en la parte inferior izquierda como se muestra en la imagen y lueg
 
 Hacemos click en **_Remote-SSH: Connect to Host..._**
 
-![vsc-remote-ssh.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/vsc-remote-ssh.png)
+![vsc-remote-ssh.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh.png)
 
 Agregamos un nuevo SSH Host, para agendar el entorno de desarrollo.​
 
-![vsc-remote-ssh2.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/vsc-remote-ssh2.png)
+![vsc-remote-ssh2.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh2.png)
 
 Colocamos el comando ssh root@ip_de_la_maquina_virtual​ (la cual lo obtuvimos con el comando ifconfig)
 
-![vsc-remote-ssh3.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/vsc-remote-ssh3.png)
+![vsc-remote-ssh3.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh3.png)
 
 Seleccionemos nuestro *path home*
 
-![vsc-remote-ssh4.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/vsc-remote-ssh4.png)
+![vsc-remote-ssh4.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh4.png)
 
 Se nos pedirá la contraseña de la máquina vitual.​ La contraseña es: **_curso_**
 
-![vsc-remote-ssh5.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/vsc-remote-ssh5.png)
+![vsc-remote-ssh5.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh5.png)
 
 Se nos solicitará abrir el directorio remoto. ​Seguimos los 4 pasos.​
 
@@ -197,4 +197,4 @@ Se nos solicitará abrir el directorio remoto. ​Seguimos los 4 pasos.​
 3. Open File Or Folder​ **"/root"** 
 4. OK
 
-![vsc-remote-ssh6.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/images/vsc-remote-ssh6.png)
+![vsc-remote-ssh6.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh6.png)
