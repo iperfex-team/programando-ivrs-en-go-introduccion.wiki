@@ -22,6 +22,31 @@ Hagamos nuestro primer código en **Go** y veamos su potencial :) https://go.dev
 
 Vamos a utilizar la librería [Asterisk AGI library for Go](https://github.com/CyCoreSystems/agi)
 
+Estas son todas las funciones que tiene la librería:
+
+* Answer
+* Command
+* Close
+* Exec
+* Get
+* GetData
+* Hangup
+* Record
+* SayAlpha
+* SayDate
+* SayDateTime
+* SayDigits
+* SayNumber
+* SayPhonetic
+* SayTime
+* Set
+* SetLogger
+* Status
+* StreamFile
+* Verbose
+* Verbosef
+* WaitForDigit
+
 Desde nuestro **Visual Studio Code** nos conectamos a nuestro servidor de desarrollo utilizando la extensión **Remote - SSH**
 
 ### Ejemplo0
