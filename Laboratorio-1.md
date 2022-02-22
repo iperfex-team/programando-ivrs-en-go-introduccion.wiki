@@ -20,14 +20,13 @@ Hagamos nuestro primer código en **Go** y veamos su potencial :) https://go.dev
 
 ## Creando nuestro primer Ejemplo: **Hello World**
 
+Vamos a utilizar la librería [Asterisk AGI library for Go](https://github.com/CyCoreSystems/agi)
+
 Desde nuestro **Visual Studio Code** nos conectamos a nuestro servidor de desarrollo utilizando la extensión **Remote - SSH**
-
-[Asterisk AGI library for Go](https://github.com/CyCoreSystems/agi)
-
 
 ### Ejemplo0
 
-Vamos a llamar al interno 12345 para hacer nuestra primera prueba. 
+Llamar desde el Zoiper al interno 12345 para hacer nuestra primera prueba. 
 
 Para eso vamos a crear el archivo **/root/programando-ivrs-en-go-introduccion/code/ejemplo0/ejemplo0.go** y vamos a realizar nuestro primer ejemplo utilizando la librería. 
 
