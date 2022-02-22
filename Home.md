@@ -4,4 +4,4 @@
 
 [[Entorno de desarrollo | Entorno de desarrollo]]
 
-[[Ejemplo 1|Ejemplo 1]]
+[[Laboratorio 1|Laboratorio 1]]
