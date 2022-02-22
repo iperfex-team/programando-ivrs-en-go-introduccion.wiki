@@ -188,6 +188,21 @@ https://wiki.asterisk.org/wiki/display/AST/AGI+Commands
 * [HANGUP](https://wiki.asterisk.org/wiki/display/AST/AGICommand_hangup)
 
 
+1. Creamos el directorio 
+
+```bash
+mkdir -p /root/programando-ivrs-en-go-introduccion/code/ejemplo1
+```
+
+
+2. Creamos desde el **Visual Studio Code** el archivo.
+
+```bash
+code /root/programando-ivrs-en-go-introduccion/code/ejemplo0/ejemplo1.go
+```
+
+Pegamos este código y salvamos.
+
 ```bash
 package main
 
@@ -197,7 +212,6 @@ import (
 
 	"github.com/CyCoreSystems/agi"
 )
-
 
 var portFastAGI string
 var serverMediaURL string
