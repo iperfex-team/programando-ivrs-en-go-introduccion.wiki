@@ -202,11 +202,11 @@ Nos muestra la cuenta que hemos creado.
 
 [![Zoiper05](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper05.png)
 
-En el input marcamos *43 para realizar la prueba de eco.
+En el teclado marcamos *43 para realizar la prueba de eco.
 
 [![Zoiper06](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper06.png)
 
-Al realizar la prueba de eco podemos probar como se escucha, si tenemos eco, el audio en ambos sentidos.
+Al realizar la prueba de eco podemos probar como se escucha, si tenemos delay, el audio en ambos sentidos, etc.
 
 [![Zoiper07](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper07.png)
 
