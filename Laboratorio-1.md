@@ -22,7 +22,7 @@ Hagamos nuestro primer código en **Go** y veamos su potencial :) https://go.dev
 
 Desde nuestro **Visual Studio Code** nos conectamos a nuestro servidor de desarrollo utilizando la extensión **Remote - SSH**
 
-**Asterisk AGI library for Go ** - [Link](https://github.com/CyCoreSystems/agi)
+[Asterisk AGI library for Go](https://github.com/CyCoreSystems/agi)
 
 
 ### Ejemplo0
