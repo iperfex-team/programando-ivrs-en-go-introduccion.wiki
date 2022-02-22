@@ -26,7 +26,7 @@ Esta es una biblioteca de interfaz Asterisk AGI que se puede usar tanto para AGI
 
 Estas son todas las funciones que tiene la librería:
 
-* Answer
+* [Answer](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L296)
 * Command
 * Close
 * Exec
