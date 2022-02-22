@@ -371,4 +371,14 @@ func handler(a *agi.AGI) {
 }
 ```
 
-Vamos a la terminar del contenedor **fastagi-dev** que ante hicimos un [Docker Attach Shell fastagi-dev]]
+Vamos a la terminar del contenedor **fastagi-dev** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-fastagi-dev)
+
+```bash
+cd ejemplo2
+go mod init ejemplo2
+go mod tidy
+go run ejemplo2
+```
+
+![go mod init ejemplo2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-ejemplo2.png)
+
