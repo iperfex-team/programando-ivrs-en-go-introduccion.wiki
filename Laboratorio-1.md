@@ -27,27 +27,27 @@ Esta es una biblioteca de interfaz Asterisk AGI que se puede usar tanto para AGI
 Estas son todas las funciones que tiene la librería:
 
 * [Answer](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L296)
-* Command
-* Close
-* Exec
-* Get
-* GetData
-* Hangup
-* Record
-* SayAlpha
-* SayDate
-* SayDateTime
-* SayDigits
-* SayNumber
-* SayPhonetic
-* SayTime
-* Set
-* SetLogger
-* Status
-* StreamFile
-* Verbose
-* Verbosef
-* WaitForDigit
+* [Command](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L212)
+* [Close](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L196)
+* [Exec](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L314)
+* [Get](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L320)
+* [GetData](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L325)
+* [Hangup](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L334)
+* [Record](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L360)
+* [SayAlpha](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L398)
+* [SayDate](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L416)
+* [SayDateTime](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L425)
+* [SayDigits](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L407)
+* [SayNumber](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L443)
+* [SayPhonetic](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L452)
+* [SayTime](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L461)
+* [Set](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L471)
+* [SetLogger](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L505)
+* [Status](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L301)
+* [StreamFile](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L476)
+* [Verbose](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L485)
+* [Verbosef](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L490)
+* [WaitForDigit](https://github.com/CyCoreSystems/agi/blob/37c07753e2eeb1fb85d10623bed5653939990742/agi.go#L495)
 
 ## Creando nuestro primer Ejemplo: **Hello World**
 
