@@ -1,3 +1,5 @@
+En este laboratorio vamos a utilizar algunos comando de AGI como: 
+
 ### AGI Commands
 
 https://wiki.asterisk.org/wiki/display/AST/AGI+Commands
