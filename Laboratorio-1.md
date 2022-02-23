@@ -169,7 +169,7 @@ drwxr-xr-x    3 root     root          4096 Feb 21 12:52 ..
 
 Ahora vamos a ejecutar por primera vez nuestro servicio. En este caso vamos a ejecutarlo sin compilar para hacer pruebas y al finalizar los ejemplos vamos a crear nuestro binario.
 
-![go run ejemplo0](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-sum-lab1.png)
+![go run laboratorio1](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-lab1.png)
 
 ### Attach Shell (asterisk-iax2)
 
