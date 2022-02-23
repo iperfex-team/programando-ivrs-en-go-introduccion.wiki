@@ -14,14 +14,14 @@ https://wiki.asterisk.org/wiki/display/AST/AGI+Commands
 1. Creamos el directorio 
 
 ```bash
-mkdir -p /root/programando-ivrs-en-go-introduccion/code/ejemplo1
+mkdir -p /root/programando-ivrs-en-go-introduccion/code/laboratorio2
 ```
 
 
 2. Creamos desde el **Visual Studio Code** el archivo.
 
 ```bash
-code /root/programando-ivrs-en-go-introduccion/code/ejemplo1/ejemplo1.go
+code /root/programando-ivrs-en-go-introduccion/code/laboratorio2/laboratorio2.go
 ```
 
 Pegamos este código y salvamos.
