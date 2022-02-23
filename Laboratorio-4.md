@@ -18,6 +18,17 @@ mkdir -p /root/programando-ivrs-en-go-introduccion/code/laboratorio4
 ```
 
 
+Vamos a la terminar del contenedor **fastagi-dev** la cual ya tenemos abierta por el laboratorio1 [Docker Attach Shell fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-fastagi-dev)
+
+```bash
+ls -la
+cd laboratorio4
+go mod init laboratorio4
+go mod tidy
+go run laboratorio4
+```
+
+
 2. Creamos desde el **Visual Studio Code** el archivo.
 
 ```bash
