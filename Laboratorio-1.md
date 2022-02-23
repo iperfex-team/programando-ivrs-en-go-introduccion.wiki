@@ -107,7 +107,7 @@ Se tendría que crear una nueva terminal mostrando algo como esto.
 
 ![Terminal fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev1.png)
 
-Luego hacemos **ls -la** y veremos el directorio **ejemplo0**
+Luego hacemos **ls -la** y veremos el directorio **laboratorio1**
 
 ![ejemplo0.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-ejemplo0.png)
 
