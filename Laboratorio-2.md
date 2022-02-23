@@ -110,6 +110,8 @@ voip*CLI> agi set debug on
 
 ![lab2 asterisk](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-lab2.png)
 
+Realicemos una llamada desde el **Zoiper** a la extensión **12345** y analicemos la salida.
+
 
 Salida de Asterisk
 ```bash
