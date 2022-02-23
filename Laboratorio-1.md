@@ -194,7 +194,7 @@ agi set debug on
 
 Realicemos una llamada desde el **Zoiper** a la extensión **12345** y analicemos la salida.
 
-![Call 12345](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-ejemplo0-asterisk-call-12345.png)
+![Call 12345](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-lab1-asterisk-call-12345.png)
 
 Podemos ver que la llamadas en la prioridad 2 llama al agi://fastagi:8000 y luego le enviamos Comandos:
 
