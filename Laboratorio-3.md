@@ -13,14 +13,14 @@ Funciones que vamos a utilizar.
 1. Creamos el directorio 
 
 ```bash
-mkdir -p /root/programando-ivrs-en-go-introduccion/code/ejemplo2
+mkdir -p /root/programando-ivrs-en-go-introduccion/code/laboratorio3
 ```
 
 
 2. Creamos desde el **Visual Studio Code** el archivo.
 
 ```bash
-code /root/programando-ivrs-en-go-introduccion/code/ejemplo2/ejemplo2.go
+code /root/programando-ivrs-en-go-introduccion/code/laboratorio1/laboratorio3.go
 ```
 
 Pegamos este código y salvamos.
@@ -114,18 +114,19 @@ func handler(a *agi.AGI) {
 }
 ```
 
-Vamos a la terminar del contenedor **fastagi-dev** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-fastagi-dev)
+Vamos a la terminar del contenedor **fastagi-dev** la cual ya tenemos abierta por el laboratorio1 [Docker Attach Shell fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-fastagi-dev)
 
 ```bash
-cd ejemplo2
-go mod init ejemplo2
+ls -la
+cd laboratorio3
+go mod init laboratorio3
 go mod tidy
-go run ejemplo2
+go run laboratorio3
 ```
 
-![go mod init ejemplo2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-ejemplo2.png)
+![go mod init lab3](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-ejemplo2.png)
 
-Nos cambiamos de terminal al contenedor **asterisk-iax2** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-asterisk-iax2)
+Nos cambiamos de terminal al contenedor **asterisk-iax2** la cual ya tenemos abierta por el laboratorio1 [Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-asterisk-iax2)
 
 Editamos el contexto para enviar al **FastAGI** distinto argumento, para ello vamos a editar el **extensions.conf** y modificaremos el contexto fastagi
 
