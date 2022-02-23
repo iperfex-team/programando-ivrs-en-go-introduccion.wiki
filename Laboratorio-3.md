@@ -18,7 +18,7 @@ mkdir -p /root/programando-ivrs-en-go-introduccion/code/laboratorio3
 2. Creamos desde el **Visual Studio Code** el archivo.
 
 ```bash
-code /root/programando-ivrs-en-go-introduccion/code/laboratorio1/laboratorio3.go
+code /root/programando-ivrs-en-go-introduccion/code/laboratorio3/laboratorio3.go
 ```
 
 Pegamos este código y salvamos.
