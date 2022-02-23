@@ -186,7 +186,7 @@ port: 4569
 
 [![Zoiper01](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper01.png)
 
-Ingresamos la IP del Asterisk
+Ingresamos la IP del Asterisk (la IP del Debian que instalamos)
 
 [![Zoiper02](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper02.png)
 
