@@ -5,3 +5,5 @@
 [[Entorno de desarrollo | Entorno de desarrollo]]
 
 [[Laboratorio 1|Laboratorio 1]]
+
+[[Laboratorio 2|Laboratorio 2]]
