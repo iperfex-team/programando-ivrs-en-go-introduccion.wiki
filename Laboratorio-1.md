@@ -62,14 +62,14 @@ Para eso vamos a crear el archivo **/root/programando-ivrs-en-go-introduccion/co
 1. Creamos el directorio 
 
 ```bash
-mkdir -p /root/programando-ivrs-en-go-introduccion/code/ejemplo0
+mkdir -p /root/programando-ivrs-en-go-introduccion/code/laboratorio1
 ```
 
 
 2. Creamos desde el **Visual Studio Code** el archivo.
 
 ```bash
-code /root/programando-ivrs-en-go-introduccion/code/ejemplo0/ejemplo0.go
+code /root/programando-ivrs-en-go-introduccion/code/laboratorio1/laboratorio1.go
 ```
 
 Pegamos este código y salvamos.
@@ -121,8 +121,8 @@ Inicializamos nuestro primer proyecto como un módulo. Es como el npm init si ha
 Una vez que hayas hecho eso, se va a generar un archivo llamado go.mod que es el que se encarga de llevar un registro de las dependencias de tu proyecto. Para instalarlas, ejecuta:
 
 ```bash
-cd ejemplo0
-go mod init ejemplo0
+cd laboratorio1
+go mod init laboratorio1
 ```
 
 La salida sería como esto.
@@ -160,7 +160,7 @@ bash-5.1# ls -la
 total 20
 drwxr-xr-x    2 root     root          4096 Feb 21 13:18 .
 drwxr-xr-x    3 root     root          4096 Feb 21 12:52 ..
--rw-r--r--    1 root     root           286 Feb 21 12:52 ejemplo0.go
+-rw-r--r--    1 root     root           286 Feb 21 12:52 laboratorio1.go
 -rw-r--r--    1 root     root           120 Feb 21 13:18 go.mod
 -rw-r--r--    1 root     root           336 Feb 21 13:18 go.sum
 ```
