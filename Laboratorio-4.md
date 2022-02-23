@@ -1,6 +1,5 @@
 Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior y crear una nueva funcion.
 
-**Componentes de lab3**
 
 * [switch](https://gobyexample.com/switch) - https://go.dev/play/p/ZkIf9zExZXx
 * a.Answer
@@ -9,7 +8,6 @@ Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior 
 * a.StreamFile
 * a.Get
 * a.Exec
-
 * servermedia
 * for
 * a.GetData
