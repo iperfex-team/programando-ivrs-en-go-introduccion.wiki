@@ -1,8 +1,8 @@
 Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior y crear una nueva funcion.
 
-* servermedia
+* [servermedia](https://github.com/lordbasex/servermedia)
 * [switch](https://gobyexample.com/switch) - https://go.dev/play/p/ZkIf9zExZXx
-* for
+* [for](https://go.dev/play/p/BEKyFaaVsdI) 
 * a.Answer
 * a.Verbose
 * a.Set
