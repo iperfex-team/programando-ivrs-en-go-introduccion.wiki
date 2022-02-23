@@ -1,18 +1,15 @@
 Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior y crear una nueva funcion.
 
-
+* servermedia
 * [switch](https://gobyexample.com/switch) - https://go.dev/play/p/ZkIf9zExZXx
+* for
 * a.Answer
 * a.Verbose
 * a.Set
 * a.StreamFile
 * a.Get
-* a.Exec
-* servermedia
-* for
 * a.GetData
-
-
+* a.Exec
 
 1. Creamos el directorio 
 
