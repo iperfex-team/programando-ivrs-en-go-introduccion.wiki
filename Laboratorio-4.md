@@ -10,6 +10,10 @@ Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior 
 * a.Get
 * a.Exec
 
+* servermedia
+* for
+* a.GetData
+
 
 
 1. Creamos el directorio 
