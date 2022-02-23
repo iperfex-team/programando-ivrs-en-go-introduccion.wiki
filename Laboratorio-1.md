@@ -175,7 +175,7 @@ Ahora vamos a ejecutar por primera vez nuestro servicio. En este caso vamos a ej
 
 Por último vamos a ejecutar nuestro contenedor de **voip** como hicimos con el contenedor de **fastagi** de la misma forma.
 
-![Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-ejemplo0.png)
+![Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-lab1.png)
 
 Una vez dentro del contenedor **voip** ejecutaremos el comando
 
