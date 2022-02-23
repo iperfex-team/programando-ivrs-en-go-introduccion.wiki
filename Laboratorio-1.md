@@ -57,7 +57,7 @@ Desde nuestro **Visual Studio Code** nos conectamos a nuestro servidor de desarr
 
 Llamar desde el Zoiper al interno 12345 para hacer nuestra primera prueba. 
 
-Para eso vamos a crear el archivo **/root/programando-ivrs-en-go-introduccion/code/ejemplo0/ejemplo0.go** y vamos a realizar nuestro primer ejemplo utilizando la librería. 
+Para eso vamos a crear el archivo **/root/programando-ivrs-en-go-introduccion/code/laboratorio1/laboratorio1.go** y vamos a realizar nuestro primer ejemplo utilizando la librería. 
 
 1. Creamos el directorio 
 
