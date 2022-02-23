@@ -1,0 +1,75 @@
+### Ejemplo1
+
+### AGI Commands
+
+https://wiki.asterisk.org/wiki/display/AST/AGI+Commands
+
+* [VERBOSE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_verbose)
+* [ANSWER](https://wiki.asterisk.org/wiki/display/AST/AGICommand_answer)
+* [SET VARIABLE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_set+variable)
+* [STREAM FILE](https://wiki.asterisk.org/wiki/display/AST/AGICommand_stream+file)
+* [HANGUP](https://wiki.asterisk.org/wiki/display/AST/AGICommand_hangup)
+
+
+1. Creamos el directorio 
+
+```bash
+mkdir -p /root/programando-ivrs-en-go-introduccion/code/ejemplo1
+```
+
+
+2. Creamos desde el **Visual Studio Code** el archivo.
+
+```bash
+code /root/programando-ivrs-en-go-introduccion/code/ejemplo1/ejemplo1.go
+```
+
+Pegamos este código y salvamos.
+
+```bash
+package main
+
+import (
+	"log"
+	"os"
+
+	"github.com/CyCoreSystems/agi"
+)
+
+var portFastAGI string
+var serverMediaURL string
+
+func init(){
+
+	portFastAGI = goDotEnvVariable("FASTAGI_PORT")
+	if portFastAGI == "" {
+		portFastAGI = "8000"
+	}
+
+	serverMediaURL = goDotEnvVariable("SERVER_MEDIA")
+	if serverMediaURL == "" {
+		serverMediaURL = "http://fastagi:8011/"
+	}
+
+}
+
+func main() {
+
+	log.Println("FastAGI Server agi://0.0.0.0:" + portFastAGI + " running...")
+	agi.Listen(":"+portFastAGI, handler)
+
+}
+
+func handler(a *agi.AGI) {
+	defer a.Close()
+
+	a.Verbose(". .: DEMO :.", 1)
+	a.Answer()
+	a.Set("CHANNEL(language)", "es")
+	a.Verbose("PRUEBA 4 - PLAYBACK AUDIO", 1)
+	a.StreamFile("tt-monkeys", "#", 1)
+	a.Set("__VAR_GLOBAL", a.Variables["agi_arg_1"])
+	a.Hangup()
+
+}
+```
