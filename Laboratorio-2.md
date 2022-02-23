@@ -39,6 +39,13 @@ import (
 var portFastAGI string
 var serverMediaURL string
 
+/**
+* Get env variables
+**/
+func goDotEnvVariable(key string) string {
+	return os.Getenv(key)
+}
+
 func init(){
 
 	portFastAGI = goDotEnvVariable("FASTAGI_PORT")
