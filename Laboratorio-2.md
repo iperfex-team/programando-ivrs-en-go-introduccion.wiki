@@ -82,7 +82,7 @@ func handler(a *agi.AGI) {
 ```
 ### Inicializar Código
 
-Vamos a la terminar del contenedor **fastagi-dev** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-fastagi-dev)
+Vamos a la terminar del contenedor **fastagi-dev** la cual ya tenemos abierta por el laboratorio1 [Docker Attach Shell fastagi-dev](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-fastagi-dev)
 
 ```bash
 ls -la
@@ -94,7 +94,7 @@ go run laboratorio2
 
 ![lab2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-lab2.png)
 
-Nos cambiamos de terminal al contenedor **asterisk-iax2** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-asterisk-iax2)
+Nos cambiamos de terminal al contenedor **asterisk-iax2** la cual ya tenemos abierta por el laboratorio1 [Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-asterisk-iax2)
 
 Ejecutamos el comando:
 
@@ -107,3 +107,5 @@ Y luego activamos el debug de **agi** con el comando **agi set debug on** dentro
 ```bash
 voip*CLI> agi set debug on
 ```
+
+![lab2 asterisk](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-lab2.png)
