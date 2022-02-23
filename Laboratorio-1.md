@@ -1,7 +1,7 @@
 
 ## Sobre Go / GoLang
 
-![Gopher](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/gopher.png)
+![Gopher](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/golang_gopher-logo1.png)
 
 **Golang** es un lenguaje de programación de código abierto creado por Google. Su enfoque principal es la productividad, algo esencial para quien actúa con sistemas multiplataforma.
 
