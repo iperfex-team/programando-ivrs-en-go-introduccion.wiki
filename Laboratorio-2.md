@@ -93,3 +93,17 @@ go run laboratorio2
 ```
 
 ![lab2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-lab2.png)
+
+Nos cambiamos de terminal al contenedor **asterisk-iax2** la cual ya tenemos abierta por el ejemplo0 [Docker Attach Shell asterisk-iax2](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/wiki/Laboratorio-1#attach-shell-asterisk-iax2)
+
+Ejecutamos el comando:
+
+```bash
+asterisk -rvvvvvvvvvvv
+```
+
+Y luego activamos el debug de **agi** con el comando **agi set debug on** dentro de la terminal de Asterisk
+
+```bash
+voip*CLI> agi set debug on
+```
