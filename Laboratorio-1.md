@@ -127,11 +127,11 @@ go mod init laboratorio1
 
 La salida sería como esto.
 
-![go mod init ejemplo0](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-mod-init-ejemplo0.png)
+![go mod init laboratorio1](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-mod-init-lab1.png)
 
 **go mod tidy**
 
-Eso comenzará a instalar los módulos que dependen nuestro proyecto. Va a descubrir todo automáticamente, simplemente leyendo el archivos del código fuente **ejemplo01.go**. Y finalmente ya podrás ejecutar o compilar nuestro servicio.
+Eso comenzará a instalar los módulos que dependen nuestro proyecto. Va a descubrir todo automáticamente, simplemente leyendo el archivos del código fuente **laboratorio1.go**. Y finalmente ya podrás ejecutar o compilar nuestro servicio.
 
 ```bash
 go mod tidy
