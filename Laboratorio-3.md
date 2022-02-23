@@ -1,5 +1,3 @@
-### Ejemplo2
-
 Funciones que vamos a utilizar.
 
 * [switch](https://gobyexample.com/switch) - https://go.dev/play/p/ZkIf9zExZXx
