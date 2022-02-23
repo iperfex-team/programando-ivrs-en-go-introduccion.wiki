@@ -210,3 +210,5 @@ go mod init laboratorio4
 go mod tidy
 go run laboratorio4
 ```
+
+![go mod init lab3](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-run-lab4.png)
