@@ -1,5 +1,3 @@
-### Ejemplo1
-
 ### AGI Commands
 
 https://wiki.asterisk.org/wiki/display/AST/AGI+Commands
