@@ -172,43 +172,7 @@ make dev
 cd /root/programando-ivrs-en-go-introduccion/docker
 docker-compose up -d
 ```
-## Zoiper client
 
-Vamos a utilizar **Zoiper v5** y configuramos la extension 100 usando Protocolo IAX2
-
-Download: **https://www.zoiper.com/en/voip-softphone/download/current**
-
-user: 100
-
-pass: 12345
-
-port: 4569
-
-[![Zoiper01](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper01.png)
-
-Ingresamos la IP del Asterisk (la IP del Debian que instalamos)
-
-[![Zoiper02](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper02.png)
-
-Luego click en **Skip**
-
-[![Zoiper03](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper03.png)
-
-Zoiper detecta automáticamente la configuración en este caso IAX UDP y click **Next**
-
-[![Zoiper04](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper04.png)
-
-Nos muestra la cuenta que hemos creado.
-
-[![Zoiper05](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper05.png)
-
-En el teclado marcamos *43 para realizar la prueba de eco.
-
-[![Zoiper06](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper06.png)
-
-Al realizar la prueba de eco podemos probar como se escucha, si tenemos delay, el audio en ambos sentidos, etc.
-
-[![Zoiper07](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper07.png)
 
 ## Visual Studio Code 
 
@@ -256,3 +220,43 @@ Se nos solicitará abrir el directorio remoto. ​Seguimos los 4 pasos.​
 4. OK
 
 ![vsc-remote-ssh6.png](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/vsc-remote-ssh6.png)
+
+
+
+## Zoiper client
+
+Vamos a utilizar **Zoiper v5** y configuramos la extension 100 usando Protocolo IAX2
+
+Download: **https://www.zoiper.com/en/voip-softphone/download/current**
+
+user: 100
+
+pass: 12345
+
+port: 4569
+
+[![Zoiper01](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper01.png)
+
+Ingresamos la IP del Asterisk (la IP del Debian que instalamos)
+
+[![Zoiper02](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper02.png)
+
+Luego click en **Skip**
+
+[![Zoiper03](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper03.png)
+
+Zoiper detecta automáticamente la configuración en este caso IAX UDP y click **Next**
+
+[![Zoiper04](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper04.png)
+
+Nos muestra la cuenta que hemos creado.
+
+[![Zoiper05](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper05.png)
+
+En el teclado marcamos *43 para realizar la prueba de eco.
+
+[![Zoiper06](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper06.png)
+
+Al realizar la prueba de eco podemos probar como se escucha, si tenemos delay, el audio en ambos sentidos, etc.
+
+[![Zoiper07](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/zoiper07.png)
