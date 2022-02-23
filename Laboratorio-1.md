@@ -204,7 +204,7 @@ Podemos ver que la llamadas en la prioridad 2 llama al agi://fastagi:8000 y lueg
 
 Y cada comando nos devuelve un TX 200
 
-![Call 12345](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-ejemplo0-asterisk-call-12345-01.png)
+![Call 12345](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-lab1-asterisk-call-12345-01.png)
 
 **Salida de Asterisk**
 
