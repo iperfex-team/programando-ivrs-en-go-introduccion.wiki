@@ -206,4 +206,63 @@ Y cada comando nos devuelve un TX 200
 
 ![Call 12345](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-asterisk-iax2-ejemplo0-asterisk-call-12345-01.png)
 
+**Salida de Asterisk**
 
+```bash
+Asterisk 18.2.2, Copyright (C) 1999 - 2018, Digium, Inc. and others.
+Created by Mark Spencer <markster@digium.com>
+Asterisk comes with ABSOLUTELY NO WARRANTY; type 'core show warranty' for details.
+This is free software, with components licensed under the GNU General Public
+License version 2 and other licenses; you are welcome to redistribute it under
+certain conditions. Type 'core show license' for details.
+=========================================================================
+Connected to Asterisk 18.2.2 currently running on voip (pid = 1)
+voip*CLI> agi set debug on
+AGI Debugging Enabled
+    -- Accepting AUTHENTICATED call from 172.16.0.10:64281:
+    --        > requested format = g723,
+    --        > requested prefs = (),
+    --        > actual format = ulaw,
+    --        > host prefs = (ulaw|alaw|gsm),
+    --        > priority = mine
+    -- Executing [12345@from-internal:1] NoOp("IAX2/100-14581", "DOCKER ASTERISK FASTAGI GO") in new stack
+    -- Executing [12345@from-internal:2] AGI("IAX2/100-14581", "agi://fastagi:8000, ivrdemo1,es") in new stack
+AGI Tx >> agi_network: yes
+<IAX2/100-14581>AGI Tx >> agi_request: agi://fastagi:8000
+<IAX2/100-14581>AGI Tx >> agi_channel: IAX2/100-14581
+<IAX2/100-14581>AGI Tx >> agi_language: en
+<IAX2/100-14581>AGI Tx >> agi_type: IAX2
+<IAX2/100-14581>AGI Tx >> agi_uniqueid: 1645639103.5
+<IAX2/100-14581>AGI Tx >> agi_version: 18.2.2
+<IAX2/100-14581>AGI Tx >> agi_callerid: 100
+<IAX2/100-14581>AGI Tx >> agi_calleridname: Test
+<IAX2/100-14581>AGI Tx >> agi_callingpres: 1
+<IAX2/100-14581>AGI Tx >> agi_callingani2: 0
+<IAX2/100-14581>AGI Tx >> agi_callington: 0
+<IAX2/100-14581>AGI Tx >> agi_callingtns: 0
+<IAX2/100-14581>AGI Tx >> agi_dnid: 12345
+<IAX2/100-14581>AGI Tx >> agi_rdnis: unknown
+<IAX2/100-14581>AGI Tx >> agi_context: from-internal
+<IAX2/100-14581>AGI Tx >> agi_extension: 12345
+<IAX2/100-14581>AGI Tx >> agi_priority: 2
+<IAX2/100-14581>AGI Tx >> agi_enhanced: 0.0
+<IAX2/100-14581>AGI Tx >> agi_accountcode: 
+<IAX2/100-14581>AGI Tx >> agi_threadid: 140575061666616
+<IAX2/100-14581>AGI Tx >> agi_arg_1:  ivrdemo1
+<IAX2/100-14581>AGI Tx >> agi_arg_2: es
+<IAX2/100-14581>AGI Tx >> 
+<IAX2/100-14581>AGI Rx << ANSWER
+<IAX2/100-14581>AGI Tx >> 200 result=0
+<IAX2/100-14581>AGI Rx << SET VARIABLE MYVAR HelloWorld!
+<IAX2/100-14581>AGI Tx >> 200 result=1
+<IAX2/100-14581>AGI Rx << HANGUP
+<IAX2/100-14581>AGI Tx >> 200 result=1
+<IAX2/100-14581>AGI Tx >> HANGUP
+    -- <IAX2/100-14581>AGI Script agi://fastagi:8000 completed, returning 4
+<IAX2/100-14581>AGI Tx >> HANGUP
+  == Spawn extension (from-internal, 12345, 2) exited non-zero on 'IAX2/100-14581'
+    -- Executing [h@from-internal:1] Hangup("IAX2/100-14581", "") in new stack
+  == Spawn extension (from-internal, h, 1) exited non-zero on 'IAX2/100-14581'
+    -- Hungup 'IAX2/100-14581'
+voip*CLI> 
+```
