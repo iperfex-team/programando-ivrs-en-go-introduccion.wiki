@@ -150,7 +150,7 @@ Al iniciar el proyecto se nos crea un archivo llamado **go.mod** y al utilizar *
 
 **go.sum**
 
-![go.sum](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-sum-ejemplo0.png)
+![go.sum](https://github.com/iperfex-team/programando-ivrs-en-go-introduccion/blob/main/images/docker-attach-shell-fastagi-dev-go-sum-lab1.png)
 
 
 Tenemos 3 archivos en total.
