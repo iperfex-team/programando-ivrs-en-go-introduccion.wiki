@@ -190,7 +190,7 @@ Verificamos la **interface ens33** con el comando ifconfig. En mi caso es 172.16
 
 Volvemos al Visual Studio Code, utilizaremos **_Plugin Remote-SSH_** para conectarnos al entorno de desarrollo y poder realizar nuestro primer deploy. 
 
-Hacemos click en la parte inferior izquierda como se muestra en la imagen y luego se nos abrirá otro menu. 
+Hacemos click en la parte inferior izquierda como se muestra en la imagen y luego se nos abrirá otro menú. 
 
 Luego click en **_Remote-SSH: Connect to Host..._**
 
