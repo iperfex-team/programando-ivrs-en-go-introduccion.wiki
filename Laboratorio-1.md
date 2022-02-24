@@ -11,7 +11,7 @@
 
 ### ¿Qué es Go y para qué sirve?
 
-Go se trata de un lenguaje compilado relativamente joven, por lo cual algunos programadores, tanto principiantes como avanzados, pueden cuestionarse la importancia de invertir recursos y tiempo en estudiarlo. ¿Valdrá la pena hacerlo y, de ser así, cuál es el mejor punto de partida?
+Go se trata de un lenguaje compilado relativamente jóven, por lo cual algunos programadores, tanto principiantes como avanzados, pueden cuestionarse la importancia de invertir recursos y tiempo en estudiarlo. ¿Valdrá la pena hacerlo? Y, de ser así, ¿Cuál es el mejor punto de partida?
 
 Hagamos nuestro primer código en **Go** y veamos su potencial :) https://go.dev/play
 
