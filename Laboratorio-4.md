@@ -1,4 +1,4 @@
-Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior y crear una nueva funcion.
+Tomando como partida el laboratorio 3 vamos a agregar un case nuevo al anterior y crear una nueva función.
 
 * [servermedia](https://github.com/lordbasex/servermedia)
 * [switch](https://gobyexample.com/switch) - https://go.dev/play/p/ZkIf9zExZXx
