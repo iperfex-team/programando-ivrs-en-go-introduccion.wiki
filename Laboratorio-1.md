@@ -97,7 +97,7 @@ func handler(a *agi.AGI) {
 
 ### Attach Shell (fastagi-dev)
 
-Vamos a ejecutar el código fuente desde El contenedor de **Docker fastagi-dev** para ello, desde el menu izquierda hacemos click en el icono de Docker
+Vamos a ejecutar el código fuente desde El contenedor de **Docker fastagi-dev** para ello, desde el menú izquierda hacemos click en el icono de Docker
 
 Luego desde el listado de Contenedores en ejecución, hacemos click y seleccionamos **Attach Shell** como en la siguiente imagen.
 
