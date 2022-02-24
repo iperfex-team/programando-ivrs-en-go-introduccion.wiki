@@ -4,7 +4,7 @@ Para implementar nuestro entorno de desarrollo vamos a necesitar un sistema de v
 
 Usaremos **Virtualbox v6.1** que es Multiplataforma y es OpenSource. 
 
-Los requisitos de la configuración de las dos máquina virtual son: 
+Los requisitos de la configuración de las dos máquina virtuales son: 
  
  * **2 CPU**
  * **4 GB RAM** 
