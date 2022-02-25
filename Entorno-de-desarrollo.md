@@ -72,7 +72,7 @@ gh auth login ## primero tiene que ejecutar **gh auth login** y autenticarse
 ### Acceso ssh con root (por default esta desactivado)
 
 ```bash
-echo "PermitRootLogin yes" > /etc/ssh/ssh_config.d/permitrootlogin.conf
+sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
 /etc/init.d/ssh restart
 ```
 
