@@ -44,7 +44,7 @@ Lista de paquetes a instalar:
 * net-tools
 * links2
 * sudo
-* ncdu (ncdu /var/lib/docker)
+* ncdu **(ncdu /var/lib/docker)**
 * nmap
 * make
 * mycli
